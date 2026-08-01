@@ -1,8 +1,8 @@
 # Hi, I'm Javier 👋
 
-Technology and software architecture leader with 15+ years of experience delivering secure, scalable and business-driven digital solutions.
+I design and lead secure, cloud-native software platforms that connect architecture, DevSecOps, AI and delivery with measurable business outcomes.
 
-My background combines enterprise architecture, software engineering, cloud platforms, DevSecOps, cybersecurity, product delivery and artificial intelligence.
+Technology and Software Architecture Leader with 15+ years of experience across financial services, energy, digital products and enterprise transformation.
 
 ## What I focus on
 
@@ -28,6 +28,21 @@ I am a university lecturer in Software Architecture, Cloud Computing and distrib
 ## Technologies
 
 C# · Java · Spring Boot · Python · React · AWS · Azure · Terraform · GitHub Actions · Docker · Kubernetes · OpenTelemetry · Grafana
+
+
+## Selected Work
+
+- **Java Concurrency Lab**  
+  Threads, parallel processing, synchronization and performance analysis.
+
+- **DevSecOps Reference Architecture**  
+  Secure software delivery practices, automated controls and observability.
+
+- **AI for Secure Software Engineering**  
+  Research and experimentation on AI-based DevSecOps risk prioritization.
+
+- **Cloud-Native Architecture Patterns**  
+  Reference architectures focused on scalability, resilience and security.
 
 ## Connect with me
 
