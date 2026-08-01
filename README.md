@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Javier 👋
 
-<!--
-**javi-toquica/javi-toquica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology and software architecture leader with 15+ years of experience delivering secure, scalable and business-driven digital solutions.
 
-Here are some ideas to get you started:
+My background combines enterprise architecture, software engineering, cloud platforms, DevSecOps, cybersecurity, product delivery and artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I focus on
+
+- Enterprise and Software Architecture
+- Cloud-Native Platforms
+- DevSecOps and Secure Software Development
+- Platform Engineering and Developer Experience
+- Artificial Intelligence applied to Software Engineering
+- Technology Portfolios and Digital Transformation
+
+## Teaching
+
+I am a university lecturer in Software Architecture, Cloud Computing and distributed software systems at Escuela Colombiana de Ingeniería Julio Garavito.
+
+## Current interests
+
+- AI-augmented software engineering
+- Secure and scalable platform architectures
+- Agentic development ecosystems
+- Architecture governance and technical decision-making
+- DevSecOps risk prioritization using AI
+
+## Technologies
+
+C# · Java · Spring Boot · Python · React · AWS · Azure · Terraform · GitHub Actions · Docker · Kubernetes · OpenTelemetry · Grafana
+
+## Connect with me
+
+- LinkedIn: [Javier Iván Toquica Barrera](https://www.linkedin.com/in/javier-toquica/)
+- Location: Bogotá, Colombia
