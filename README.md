@@ -25,9 +25,21 @@ I am a university lecturer in Software Architecture, Cloud Computing and distrib
 - Architecture governance and technical decision-making
 - DevSecOps risk prioritization using AI
 
+## Leadership & Impact
+
+- Technology portfolio and delivery leadership
+- Enterprise and software architecture governance
+- Multidisciplinary engineering team leadership
+- Secure software development and DevSecOps adoption
+- Translation of business strategy into technology execution
+
 ## Technologies
 
-C# · Java · Spring Boot · Python · React · AWS · Azure · Terraform · GitHub Actions · Docker · Kubernetes · OpenTelemetry · Grafana
+Java · Spring Boot · Python · C#/.NET · React  
+AWS · Azure · Terraform · Kubernetes · Docker  
+GitHub Actions · OpenTelemetry · Grafana
+
+Architecture: Cloud-Native · Distributed Systems · Microservices · Event-Driven Architecture · DevSecOps · Platform Engineering
 
 
 ## Selected Work
